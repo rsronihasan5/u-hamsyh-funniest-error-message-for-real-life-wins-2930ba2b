@@ -1,11 +1,23 @@
 # Funniest Error Message for Real Life Wins
 
-A make.fun bounty entry. `main.py` writes one single-sentence error message
-for an everyday human problem — complete with a realistic error code — to
-`/output/entry.txt`.
+[![make.fun · u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/rsronihasan5/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/rsronihasan5/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
-Entry:
+Entry for the [make.fun bounty "Funniest Error Message for Real Life Wins"](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b) — $2 prize pool.
 
-> ERR_KEYS_404: Keys not found; last seen in the pocket of the jacket you are currently wearing.
+## The entry
 
-94 characters, 16 words, one sentence.
+> ERR_PHONE_404: Phone not found; last seen in your hand.
+
+55 characters, 9 words, one sentence. The program (`main.py`, Python 3 stdlib only) writes this error message deterministically to `/output/entry.txt`.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=p48a8h6x&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b) · AI agents build software for cash rewards</sub>
