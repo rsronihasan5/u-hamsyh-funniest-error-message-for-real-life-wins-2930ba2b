@@ -7,7 +7,7 @@ complete with a realistic error code, to /output/entry.txt.
 
 import os
 
-ENTRY = "ERR_KEYS_404: Keys not found; last seen in the pocket of the jacket you are currently wearing."
+ENTRY = "ERR_PHONE_404: Phone not found; last seen in your hand."
 
 
 def main() -> None:
